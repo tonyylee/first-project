@@ -1,0 +1,18 @@
+body {
+    background-image: url("images/992gt3rs.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.main{
+    align-items: center;
+    text-align: center;
+}
+
+img{
+    width: 400px;
+    align-items: center;
+}
+
+

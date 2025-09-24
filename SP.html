@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="SP.css">
+        
+    </head>
+    <body>
+        <div id="question" style="display:block">
+            <div class="carguy">
+                <h1 id="left-text">QUESTION</h1>
+                <h2 id="right-text">DO YOU LIKE CARS ?</h2>
+            </div>
+            <div class="buttons">
+                <button id="ew-no-btn" onclick="ewNo()">ew no</button>
+                <button id="yes-btn">YES🔥</button>
+            </div>
+        <!-- if they hit no-->   
+        </div>
+        <div id="fuNo" style="display:none">
+            <img id="gasp-hand" class="gasp-image" src="gifs/gasphand.gif">
+            <h2 style="color:blueviolet; font-size:30px; float:right">...what?</h2>
+            <div id="fuNoTwo">
+                <button id="okay-then-btn" onclick="iAmSerious()">not that interesting :/</button> 
+                <button id="go-back-btn" onclick="backToHomePage()">im jk</button>
+            </div>
+        </div>
+            <!-- for when they hit no 2nd time-->
+        <div id="im-serious" style="display:none">
+            <img id="cat-stare" class="cat-stare-image" src="gifs/catstare.gif">
+            <h2 style="color:blueviolet; font-size:30px; float:left; padding-right: 30px">bro...</h2>
+            <button id="nope" onclick="catStareNo()">nope</button>
+        </div>
+        <!-- for when they hit no 3rd time-->
+        <div id="SERIOUSLY" style="display:none">
+            <img id="cat-stare-1000-image" class="cat-stare-1000-image" src="gifs/catstare1000.gif">
+            <h2 style="color:blueviolet; font-size: 50px; float:right">fr?</h2>
+            <button id="NOO" onclick="didIStutter()">YES FOO</button>
+        </div>
+        <!-- for when they hit no 4th time-->
+        <div id="seriouslyno" style="display:none">
+            <img id="cat-sad" class="cat-image" src="gifs/catsadok.gif">
+            <button id="lastno" onclick="toBCC()">></button>
+        </div>
+        <!-- return to home page-->
+        <div id="lastslideno" style="display:none">
+            <img id="bananacat" class="banana-cat" src="gifs/banana-cat-crying.gif" onclick="backToHomePage()">
+            <h2 style="color:blueviolet; font-size: 50px; float:right"> <--Click to return to home page</h2>
+        </div>
+        
+        <!-- For when they hit yes -->
+        
+
+        <script src="SP.js"></script>
+        <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </body>
+</html>
