@@ -1,37 +1,41 @@
-# first-project
+Interactive Web Quiz: "Do You Like Cars?"
 
-This is a playful, interactive web-based quiz built with HTML, CSS, and JavaScript. Users are asked “Do you like cars?” and can respond with Yes or No. Depending on the responses, the page dynamically:
+This is an interactive, web-based quiz created using HTML, CSS, and JavaScript. The project demonstrates dynamic content manipulation, conditional user flows, and basic DOM interaction in a playful, engaging format.
 
-Displays funny GIFs and animations.
+Overview
 
-Shows different reactions based on multiple “No” responses.
+Users are asked a simple question: “Do you like cars?”. Based on their responses, the page reacts dynamically by:
 
-Uses buttons and click events to navigate between slides.
+Displaying humorous GIFs and animations.
 
-Implements progressive, conditional storytelling with each interaction.
+Responding differently when multiple “No” answers are selected.
 
-Features:
+Navigating between slides using interactive buttons and click events.
 
-Multi-step reaction sequence for “No” responses (up to 4 levels).
+Implementing a progressive, conditional storytelling experience.
 
-Immediate redirect for “Yes” responses (SP2.html).
+Features
 
-Dynamic hiding/showing of elements using JavaScript.
+Multi-step reactions for “No” responses (up to 4 levels).
 
-Lighthearted animations and gifs for engagement.
+Immediate redirect for “Yes” responses to SP2.html.
 
-Languages Used (approximate % by code lines):
+Dynamic element display, showing or hiding content based on user interactions.
 
-JavaScript: 40%
+Lighthearted animations and GIFs to enhance engagement.
 
-HTML: 35%
+Technologies Used
 
-CSS: 25%
+JavaScript – 40%
 
-Notes:
+HTML – 35%
 
-Built as a fun, experimental project for learning DOM manipulation and interactive UI.
+CSS – 25%
 
-Code may be messy and not fully semantically structured, as it was an early project.
+Notes
 
-Fully client-side, no backend.
+Developed as an experimental project to practice DOM manipulation and interactive UI design.
+
+The code is fully client-side; no backend or database is used.
+
+Some parts of the code may not follow strict semantic or structural conventions, as this was an early learning project.
